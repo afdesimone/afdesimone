@@ -9,7 +9,7 @@ I build end-to-end analytics projects using **SQL** and **Power BI** to analyze 
 - SQL (CTEs, views, schema design)
 - Power BI (dashboards, KPIs)
 - Excel
-- Python (introductory)
+- Python (Pandas, Plotly)
 - R (introductory econometrics)
 
 ---
