@@ -1,6 +1,6 @@
 # Hi, I’m Anthony 👋
 
-Aspiring **Data Analyst** with a background in **Chemistry and Economics**.  
+**Data Analyst** with a background in **Chemistry and Economics**.  
 I build end-to-end analytics projects using **SQL** and **Power BI** to analyze data and communicate insights clearly.
 
 ---
